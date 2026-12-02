@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Shiqi Zhong | ePortfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: planning.qmd
+        text: Career & Action Plan
+      - href: reflections.qmd
+        text: Reflections
+      - href: projects.qmd
+        text: Evidence & Projects
+      - href: cv.qmd
+        text: Master CV
+    right:
+      - icon: github
+        href: https://github.com/nikkiz07
+      - icon: linkedin
+        href: https://www.linkedin.com/in/shiqi-zhong-938426440/
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    code-fold: true

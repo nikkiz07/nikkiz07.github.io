@@ -1,0 +1,73 @@
+---
+title: "Reflections & Skills Competence"
+toc: true
+---
+
+## 1. Chosen Reflection Model & Rationale
+
+### Selected Model: Gibbs' Reflective Cycle (1988)
+To structure my learning and professional development throughout the MSc programme, I have adopted **Gibbs' Reflective Cycle (1988)**, which guides reflection through six sequential stages: **Description, Feelings, Evaluation, Analysis, Conclusion, and Action Plan**.
+
+### Rationale for Choice
+* **Alignment with Engineering & Scientific Iteration:** Coming from a computer science and software engineering background, I am accustomed to iterative debugging and empirical evaluation loops. Gibbs' cycle mirrors this structured problem-solving workflow—moving systematically from objective observation (*Description*) to root-cause diagnosis (*Analysis*) and concrete next steps (*Action Plan*).
+* **Capturing Cognitive & Cross-Cultural Transitions:** Unlike purely descriptive models, Gibbs explicitly incorporates *Feelings* and *Evaluation*. Transitioning into a UK postgraduate environment involves navigating unfamiliar academic conventions, collaborative group dynamics, and career uncertainties. Acknowledging initial friction points helps separate emotional stress from actionable skill gaps.
+
+---
+
+## 2. Transition to the MSc
+
+* **Description & Feelings:**  
+  Transitioning from an undergraduate Computer Science background and industry backend engineering into a UK MSc programme focused on biostatistics, epidemiology, causal inference, and clinical study design has been both stimulating and demanding. Initially, the shift in academic culture—characterized by fast-paced seminars, independent critical reading, and strict word-count limits—felt markedly different from software engineering environments where success is measured primarily by system throughput and code execution.
+* **Evaluation & Analysis:**  
+  What worked well was applying a **first-principles verification habit**: whenever encountering abstract statistical formulations (such as multilevel models or clinical trial power calculations), cross-checking manual mathematical derivations against R and Stata simulations accelerated my conceptual mastery. However, group exercises—such as designing a randomized controlled trial protocol and presenting concise two-minute literature critiques—highlighted that strong coding skills alone are insufficient without structured scientific argumentation and synchronized team communication.
+* **Conclusion & Action:**  
+  This transition has reshaped how I approach data problems: I now prioritize **study design validity, bias control, and causal interpretability** before selecting a machine learning architecture. Moving forward, I will continue pairing computational verification with active seminar participation to strengthen my academic voice.
+
+---
+
+## 3. Skills Competence Across the Four Domains
+
+### A. Areas of Highest Confidence & Supporting Experiences
+* **Personal Effectiveness & Technical Execution:**  
+  I feel most confident in **independent technical problem-solving, software implementation, and quantitative data processing**. Prior experience engineering distributed cloud storage and enterprise search infrastructure in C++ taught me how to debug complex systems methodically under tight constraints.
+* **Quantitative Modeling & Empirical Validation:**  
+  Through end-to-end projects—including my [CNN Breast Histopathology Classification](posts/breast-histopathology-cnn/index.qmd) study (achieving 90%+ test accuracy) and [Bank Credit Risk Assessment](posts/bank-credit-risk-assessment/index.qmd) pipeline—I have built strong confidence in feature engineering, PyTorch/Scikit-learn modeling, and multi-metric validation (ROC-AUC, KS curves, PSI).
+
+### B. Skills Most Valued by Employers
+Based on technical job specifications and industry trends in AI and Data Science, employers look beyond isolated algorithmic knowledge and prioritize three core competencies:
+
+1. **Production-Ready Engineering & Reproducibility:** The ability to write clean, maintainable code (Python, C++, SQL, Git) and deploy scalable data pipelines rather than one-off notebooks.
+2. **Data Storytelling & Stakeholder Translation:** Translating statistical outputs (such as risk scores or clinical trial metrics) into clear, actionable business or healthcare recommendations for non-technical decision-makers.
+3. **Cross-Functional Collaboration & Adaptability:** Working effectively across multidisciplinary teams (clinicians, product managers, engineers) under ambiguous real-world data constraints.
+
+### C. Priority Skills to Develop for MSc & Career Success
+To maximize my performance on this MSc programme and competitiveness in the UK graduate market, I need to prioritize developing:
+
+* **Critical Academic Synthesis & Concise Communication (Academic & Employability):** Mastering the ability to critique peer-reviewed literature succinctly and present complex technical findings within strict time or word limits.
+* **Independent Research Design (Research Development):** Moving from executing well-defined engineering specifications to formulating original research questions, managing ethical/data governance requirements, and designing rigorous experimental protocols for my MSc dissertation.
+
+### D. Domain-by-Domain Development Plan (Year Ahead)
+
+#### 1. Personal Effectiveness
+* **Target Skills & Behaviours:** Proactive workload prioritization across taught coursework, dissertation preparation, and graduate job applications; maintaining structured reflection habits.
+* **Action Steps:** Implement weekly time-blocking schedules, break major assignments into bi-weekly milestones, and update this ePortfolio after each major module or project milestone.
+* **Progress Indicators:** 100% on-time submission rate for coursework; documented reflection entries logged consistently each term.
+* **Support Needed:** University postgraduate study skills workshops on time management and productivity.
+
+#### 2. Employability
+* **Target Skills & Behaviours:** Tailoring technical narratives for UK employers, competency-based interview communication, and proactive professional networking.
+* **Action Steps:** Convert my Master CV into targeted role-specific CVs; expand this Quarto ePortfolio with interactive project walkthroughs; attend university tech/health career fairs and alumni panels.
+* **Progress Indicators:** Constructive feedback from Careers Service advisors; progression to technical and behavioral interview stages.
+* **Support Needed:** 1-to-1 CV consultations, mock interview sessions, and employer networking events hosted by the University Careers Service.
+
+#### 3. Academic Development
+* **Target Skills & Behaviours:** Critical appraisal of methodological limitations in published studies and precision in academic English writing.
+* **Action Steps:** Prepare structured critical discussion questions ahead of weekly seminars; review marker feedback systematically before drafting subsequent coursework reports.
+* **Progress Indicators:** Measurable improvement in rubric scores for critical analysis and academic clarity across Term 1 and Term 2 assessments.
+* **Support Needed:** Academic Writing Centre workshops, module leader office hours, and peer study group reviews.
+
+#### 4. Research Development
+* **Target Skills & Behaviours:** End-to-end research project management, reproducible statistical workflows (R/Python/Stata), and scientific dissemination.
+* **Action Steps:** Select an MSc dissertation topic aligned with Digital Health/Wearables or Applied ML; maintain version-controlled analysis pipelines on GitHub; practice presenting research proposals clearly.
+* **Progress Indicators:** Formal approval of dissertation proposal, clean reproducible codebase, and successful dissertation submission.
+* **Support Needed:** Regular dissertation supervisor mentorship, departmental research seminars, and ethics/data governance guidance.

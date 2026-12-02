@@ -1,0 +1,103 @@
+---
+title: "Shiqi Zhong"
+subtitle: "MSc Health informatics | Data Science, Machine Learning & Software Engineer"
+image: images/profile.jpg
+about:
+  id: hero-heading
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/nikkiz07
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/shiqi-zhong-938426440/
+    - icon: envelope
+      text: Email
+      href: mailto:nikkizhong07@gmail.com
+    - icon: file-earmark-pdf
+      text: Resume / CV
+      href: files/resume.pdf
+page-layout: full
+toc: false
+---
+::: {#hero-heading}
+
+## Hi, I'm Nikki 👋
+
+I am an MSc student with a background in Computer Science, Data Science, and distributed backend engineering. My work bridges quantitative modeling (biostatistics, machine learning, risk analytics) and scalable software development.
+
+Currently, I focus on **Applied Machine Learning, Digital Health & Wearable Analytics, and Data-Driven Decision Systems**, seeking opportunities as an **AI Engineer, Data Scientist, or Quantitative/Algorithm Engineer**.
+
+* [View My Career Action Plan →](planning.qmd)
+* [Read My MSc Reflections →](reflections.qmd)
+* [Explore My Projects →](projects.qmd)
+
+:::
+
+---
+
+## Overarching Education & Career Goals
+
+* **Education Goal:** During my MSc in Applied Statistical Modelling and Health Informatics, I aim to achieve the following academic and technical goals:
+    1. Strengthen my Statistical and Analytical Foundations
+    2. Develop Advanced AI and Machine Learning Skills
+    3. Produce High-quality Independent Research
+    4. Enhance Academic and Professional Communication
+
+* **Career Goal:** After graduation, I aim to secure a position in Data Science, AI Engineering or Machine Learning Engineering. I would like to gain practical experience in developing AI-driven applications, building predictive models and working with real-world data.
+
+---
+
+## Authentic Self Collage
+<!-- 
+*(制作好拼贴画后，将其放入 `images/collage.png` 并取消下面一行的注释)* -->
+
+<!-- ![My Authentic Self Collage](images/collage.png){width=85%} -->
+
+<!-- **Reflection on My Collage:**  
+*(用 3–5 句话解释拼贴画里的元素代表什么——例如你的工科背景、对数据与医疗健康的兴趣、个人核心价值观以及生活爱好。)* -->
+*(to be updated......)*
+
+
+---
+
+## Core Technical Stack
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### 🤖 Machine Learning & AI
+* **Deep Learning:** PyTorch, CNNs, Transfer Learning, Computer Vision (OpenCV)
+* **Tabular & Risk Modeling:** Scikit-learn, Random Forest, Logistic Regression, Feature Engineering
+* **Evaluation:** ROC-AUC, KS Curves, PSI, Cross-Validation
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### 📊 Data Science & Biostatistics
+* **Languages:** Python (Pandas, NumPy), R, Stata, SQL
+* **Quantitative Methods:** Causal Inference, Clinical Trial Design, Multilevel & Survival Modeling, A/B Testing
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### ⚙️ Software & Systems Engineering
+* **Backend & Systems:** C++, Linux, Epoll Event-Driven Architecture, Microservices
+* **Data Infrastructure:** Redis, MySQL, Inverted Indexing, Distributed Storage
+* **DevOps & Tools:** Git, Docker, VS Code
+:::
+
+:::
+
+---
+
+## Featured Projects
+
+* **[Classification of Breast Histopathological Images Based on CNNs](posts/breast-histopathology-cnn/index.qmd)**  
+  *Deep Learning / Medical AI* — Benchmarked custom CNNs against PyTorch transfer learning models on the multi-magnification BreakHis dataset, achieving **90%+ test accuracy**.
+
+* **[Bank Customer Credit Risk Assessment & Scoring System](posts/bank-credit-risk-assessment/index.qmd)**  
+  *FinTech / Data Mining* — Engineered behavioral credit indicators (spending continuity, ATM frequency) and validated Logistic Regression & Random Forest models via ROC-AUC, KS, and PSI.
+
+* **[View All Projects & Technical Case Studies →](projects.qmd)**

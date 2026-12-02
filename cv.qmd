@@ -1,0 +1,49 @@
+---
+title: "Master Curriculum Vitae"
+toc: true
+---
+
+> **Note:** This Master CV serves as a comprehensive, living record of my academic background, technical engineering experience, research projects, and skills, updated throughout my MSc programme.
+
+[Download Master CV (PDF)](files/resume.pdf){.btn .btn-primary .btn-sm role="button"}
+
+---
+
+## Education
+
+* **MSc Applied Statistical Modelling and Health Informatics** | *King's College London, UK* (2026 – Present)
+  * **Relevant Modules:** Causal Modelling and Evaluation, Machine Learning, Natural Language Processing (NLP), Clinical Trials.
+* **BSc Computer Science (Data Science & Big Data technology)** | *Shanxi University, China* (2020 – 2024)
+    * **Key Focus:** Data Structures & Algorithms, Distributed Systems, Database Architecture, Machine Learning, Big Data Processing.
+
+---
+
+## Software Engineering Experience(2024-2026)
+
+### Enterprise Cloud Storage Backend System (Distributed Architecture)
+* **Tech Stack:** C++, Microservices, JWT Authentication, Linux
+* Architected and developed a distributed enterprise cloud storage backend integrated with internal office automation (OA) workflows.
+* Implemented chunked file transfers with breakpoint resume capabilities and stateless JWT authentication, supporting **20,000 peak QPS**, **280 Gb/s network bandwidth**, and **99.9999% storage reliability**.
+
+### Distributed Paperless Office File Search Engine
+* **Tech Stack:** C++, Linux Epoll, Redis, Inverted Indexing, NLP Segmentation
+* Engineered a high-throughput document retrieval engine featuring Chinese word segmentation, TF-IDF relevance weighting, and inverted indexing.
+* Integrated Epoll event-driven networking, priority-queue minimum edit distance query suggestions, and multi-tier LRU/Redis caching—handling **20,000 peak QPS** and improving query efficiency by **over 50%**.
+
+---
+
+## Research & Data Science Projects
+
+* **Bank Customer Credit Risk Assessment & Scoring System** | *Data Mining & ML Specialist* (Sep 2023 – Nov 2023) — [View Project Details →](posts/bank-credit-risk-assessment/index.qmd)
+  * Built an end-to-end default prediction pipeline using behavioral feature engineering (annual consumption mean, zero-spending weeks, ATM frequency), benchmarking Logistic Regression and Random Forest via ROC-AUC, KS curves, and PSI.
+* **Classification of Breast Histopathological Images Based on CNNs** | *Project Lead* (Mar 2023 – Jun 2023) — [View Project Details →](posts/breast-histopathology-cnn/index.qmd)
+  * Developed PyTorch custom CNN and transfer learning pipelines on the multi-magnification BreakHis dataset using OpenCV/NumPy preprocessing, achieving **90%+ test accuracy**.
+
+---
+
+## Technical Skills & Competencies
+
+* **Programming & Statistical Computing:** Python (PyTorch, Scikit-learn, Pandas, NumPy, OpenCV), C++/C, R, Stata, SQL
+* **Quantitative & Modeling Methods:** Supervised/Deep Learning, Causal Inference, Clinical Trial Design, Survival & Multilevel Analysis, Risk Scoring (ROC-AUC, KS, PSI)
+* **Systems & Infrastructure:** Linux, Epoll, Microservices, Redis, MySQL, Oracle, Git, Docker
+* **Languages:** Mandarin Chinese (Native), English (Full Professional & Academic Proficiency), Japanese (Basic)

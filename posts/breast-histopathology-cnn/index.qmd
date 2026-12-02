@@ -1,0 +1,49 @@
+---
+title: "Classification of Breast Histopathological Images Based on CNNs"
+description: "Automated binary/multi-class classification of breast cancer histopathology images across multiple magnification levels using PyTorch transfer learning, achieving 90%+ test accuracy."
+date: "2023-06-15"
+categories: [Python, PyTorch, OpenCV, Computer Vision, Medical AI]
+image: cover.png  
+---
+
+**Duration:** March 2023   
+**Tech Stack:** Python, PyTorch, OpenCV, NumPy, Scikit-learn  
+**Dataset:** BreakHis (Breast Cancer Histopathological Database)
+
+---
+
+## 1. Overview & Motivation
+
+Histopathological examination remains the gold standard for diagnosing breast cancer, yet manual microscopic inspection is time-consuming and subject to inter-observer variability. In this project, I spearheaded the end-to-end development of a deep learning classification pipeline—from topic formulation and preprocessing design to model architecture benchmarking and clinical metric evaluation—to distinguish benign from malignant breast tissue images.
+
+---
+
+## 2. Data & Preprocessing Pipeline
+
+* **Dataset:** Utilized the public **BreakHis** dataset, which comprises microscopic biopsy images of breast tumor tissue captured across multiple magnification factors (40X, 100X, 200X, and 400X).
+* **Image Standardization & Augmentation:** Built a preprocessing workflow using **Python, OpenCV, and NumPy** to resize images, normalize pixel intensity distributions, and apply spatial data augmentation (random flips, rotations, and cropping) to prevent overfitting on limited medical samples.
+
+---
+
+## 3. Model Architecture & Training
+
+* **Architecture Benchmarking:** Implemented and compared custom Convolutional Neural Network (CNN) baselines against **transfer learning** architectures (pretrained backbones fine-tuned on histopathology features) using **PyTorch**.
+* **Optimization Strategy:** Trained networks using **Cross-Entropy Loss** and the **Adam** optimizer with learning rate scheduling to ensure stable convergence across varying magnification scales.
+
+---
+
+## 4. Evaluation & Key Results
+
+To ensure reliability in a medical diagnostic context beyond raw accuracy, model performance was systematically evaluated using:
+
+* **Confusion Matrices** to inspect false-negative and false-positive rates.
+* **ROC Curves & AUC Metrics** to measure discriminative capability across classification thresholds.
+
+> **Key Outcome:** Transfer learning models consistently outperformed custom CNN baselines, achieving **90%+ test accuracy** and demonstrating the practical feasibility of deep learning-assisted screening in digital pathology.
+
+---
+
+## 5. Future Improvements
+
+* Incorporating stain normalization (e.g., Macenko method) to reduce color variation across different laboratory slide preparations.
+* Integrating Grad-CAM visualizations to highlight the cellular regions driving model predictions for better clinical interpretability.

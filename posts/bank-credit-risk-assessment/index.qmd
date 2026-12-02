@@ -1,0 +1,54 @@
+---
+title: "Bank Customer Credit Risk Assessment & Scoring System"
+description: "End-to-end machine learning credit risk framework predicting banking client default probabilities using behavioral feature engineering, Logistic Regression, and Random Forest models."
+date: "2023-11-27"
+categories: [Python, Machine Learning, FinTech, Risk Modeling, Feature Engineering]
+image: cover.png  
+---
+
+**Role:** Data Mining & Machine Learning Specialist  
+**Duration:** September 2023 – November 2023  
+**Tech Stack:** Python, Scikit-learn, Pandas, NumPy  
+**Domain:** Credit Risk Modeling & Financial Analytics
+
+---
+
+## 1. Overview & Business Objective
+
+Accurate default prediction is critical for retail banking risk control and capital allocation. In this project, I designed and implemented an end-to-end credit risk assessment and scoring framework leveraging multi-dimensional customer demographic, transaction, and repayment behavior records to estimate default probabilities and segment high-risk banking clients.
+
+---
+
+## 2. Data Preprocessing & Feature Engineering
+
+Executed a full data mining pipeline to transform raw banking logs into high-signal credit indicators:
+
+* **Data Cleaning & Transformation:** Handled missing values, treated extreme outliers, applied feature normalization, and performed categorical variable encoding during Exploratory Data Analysis (EDA).
+* **Behavioral Feature Construction:** Engineered domain-specific features capturing customer consumption stability and repayment capacity, including:
+  * **Annual Spending Average** (`annual consumption mean`)
+  * **ATM Withdrawal Frequency**
+  * **Weeks with Zero Spending** (measuring account dormancy and cash-flow activity)
+
+---
+
+## 3. Modeling & Comparative Analysis
+
+Developed and benchmarked interpretable linear models against non-linear ensemble methods to balance predictive power with regulatory explainability:
+
+* **Logistic Regression:** Built as a transparent baseline scorecard model to quantify directional feature effects on default odds.
+* **Random Forest:** Trained an ensemble tree model to capture complex non-linear interactions across transaction and repayment behaviors.
+
+---
+
+## 4. Validation Metrics & Key Findings
+
+To ensure statistical discrimination and population stability under real-world banking standards, models were rigorously validated using **ROC-AUC**, **Kolmogorov-Smirnov (KS) curves**, and **Population Stability Index (PSI)** metrics.
+
+> **Key Findings:** Feature importance and model attribution analysis consistently identified **"Weeks with Zero Spending"** and **"Annual Consumption Mean"** as the strongest behavioral predictors of customer creditworthiness and default risk.
+
+---
+
+## 5. Practical Takeaways
+
+* Behavioral transaction patterns (spending continuity and average volume) provide substantially stronger early-warning signals for credit default than static demographic attributes alone.
+* Combining Random Forest feature discovery with Logistic Regression interpretability offers a practical workflow for financial risk teams requiring both accuracy and auditability.

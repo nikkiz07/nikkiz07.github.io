@@ -1,0 +1,54 @@
+---
+title: "Career Planning: SWOT & SMART Action Plan"
+toc: true
+---
+
+## 1. Personal SWOT Analysis
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .swot-box .swot-s}
+### 💪 Strengths (Internal)
+* **Technical & Coding Foundation:** Strong programming skills in Python, C++, R, and Stata, backed by real-world distributed system engineering experience.
+* **Quantitative Rigor:** Solid grasp of machine learning pipelines, statistical modeling, and first-principles verification.
+<!-- * *(可继续补充 1-2 点)* -->
+:::
+
+::: {.g-col-12 .g-col-md-6 .swot-box .swot-w}
+### ⚠️ Weaknesses (Internal)
+* **Academic Writing & Critical Synthesis:** Adapting to UK postgraduate standards in critical literature appraisal and concise academic argumentation.
+* **Domain-Specific Clinical/UK Market Knowledge:** Building deeper familiarity with UK healthcare/tech industry standards and networking norms.
+<!-- * *(可继续补充 1-2 点)* -->
+:::
+
+::: {.g-col-12 .g-col-md-6 .swot-box .swot-o}
+### 🚀 Opportunities (External)
+* **MSc Research Project:** Chance to specialize in high-impact areas such as Digital Health, Wearable Analytics, or Applied NLP.
+* **University Career & Skills Workshops:** Access to UK graduate employability sessions, CV clinics, and industry networking events.
+<!-- * *(可继续补充 1-2 点)* -->
+:::
+
+::: {.g-col-12 .g-col-md-6 .swot-box .swot-t}
+### 🛡️ Threats (External)
+* **Competitive UK Graduate Job Market:** High competition for AI/Data Science roles and visa sponsorship constraints.
+* **Intense MSc Timeline:** Balancing heavy coursework, group projects, and early dissertation preparation simultaneously.
+<!-- * *(可继续补充 1-2 点)* -->
+:::
+
+:::
+
+### Reflection on the SWOT Activity
+* **How was this activity?**  
+  Completing this SWOT analysis was a structured and grounding exercise. During an intensive MSc term, it is easy to become absorbed in immediate technical tasks—debugging scripts or preparing weekly seminar discussions—without stepping back to evaluate overall career readiness. Mapping internal capabilities against external market realities forced me to assess my profile objectively rather than relying solely on past engineering achievements.
+* **What did you learn about yourself?**  
+  I realized that while my technical execution and quantitative problem-solving provide a strong competitive foundation, my biggest growth leverage does not lie in learning another programming syntax. Instead, it lies in **translating technical depth into clear academic and commercial narratives**, managing time proactively across competing priorities, and engaging earlier with the UK professional network.
+---
+
+## 2. Action Plan (SMART Goals)
+
+| Timeframe | Goal Category | SMART Goal Description | Success Metric / Evidence |
+| :--- | :--- | :--- | :--- |
+| **Short-Term**<br>*(Dec 2026 – Feb 2027)* | Academic & Research Development | Complete all Term 1 quantitative coursework and critical paper appraisals on schedule, and finalize my MSc dissertation topic and supervisor match (targeting Digital Health/Wearables or Applied ML) by **15 February 2027**. | Module grades; approved dissertation project selection form. |
+| **Short-Term**<br>*(Dec 2026 – Feb 2027)* | Employability & Personal Effectiveness | Book at least one **1-to-1 University Careers Service CV review**, tailor my Master CV into two targeted profiles (AI/ML Engineer & Data Scientist), and submit **15+ targeted UK graduate/internship applications** by **28 February 2027**. | Updated CV versions; career clinic feedback notes; application tracker. |
+| **Medium-Term**<br>*(Mar 2027 – Aug 2027)* | Research & Technical Portfolio | Execute reproducible data analysis and model validation for my MSc dissertation by **August 2027**, and publish at least **two new end-to-end technical case studies** (with interactive visualizations) onto this ePortfolio. | Submitted MSc dissertation; live Quarto project pages & GitHub repos. |
+| **Long-Term**<br>*(Sep 2027 – 2029)* | Career Progression | Secure a full-time **AI Engineer or Data Scientist** role in the UK or international tech/healthcare sector upon graduation, and successfully lead the deployment of at least one end-to-end analytical or ML pipeline in production within my first 18 months. | Graduate job offer; documented production system milestones. |
