@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "reflections.html",
+    "href": "reflections.html",
+    "title": "Reflections & Skills Competence",
+    "section": "",
+    "text": "To structure my learning and professional development throughout the MSc programme, I have adopted Gibbs’ Reflective Cycle (1988), which guides reflection through six sequential stages: Description, Feelings, Evaluation, Analysis, Conclusion, and Action Plan.\n\n\n\n\nAlignment with Engineering & Scientific Iteration: Coming from a computer science and software engineering background, I am accustomed to iterative debugging and empirical evaluation loops. Gibbs’ cycle mirrors this structured problem-solving workflow—moving systematically from objective observation (Description) to root-cause diagnosis (Analysis) and concrete next steps (Action Plan).\nCapturing Cognitive & Cross-Cultural Transitions: Unlike purely descriptive models, Gibbs explicitly incorporates Feelings and Evaluation. Transitioning into a UK postgraduate environment involves navigating unfamiliar academic conventions, collaborative group dynamics, and career uncertainties. Acknowledging initial friction points helps separate emotional stress from actionable skill gaps."
+  },
+  {
+    "objectID": "reflections.html#chosen-reflection-model-rationale",
+    "href": "reflections.html#chosen-reflection-model-rationale",
+    "title": "Reflections & Skills Competence",
+    "section": "",
+    "text": "To structure my learning and professional development throughout the MSc programme, I have adopted Gibbs’ Reflective Cycle (1988), which guides reflection through six sequential stages: Description, Feelings, Evaluation, Analysis, Conclusion, and Action Plan.\n\n\n\n\nAlignment with Engineering & Scientific Iteration: Coming from a computer science and software engineering background, I am accustomed to iterative debugging and empirical evaluation loops. Gibbs’ cycle mirrors this structured problem-solving workflow—moving systematically from objective observation (Description) to root-cause diagnosis (Analysis) and concrete next steps (Action Plan).\nCapturing Cognitive & Cross-Cultural Transitions: Unlike purely descriptive models, Gibbs explicitly incorporates Feelings and Evaluation. Transitioning into a UK postgraduate environment involves navigating unfamiliar academic conventions, collaborative group dynamics, and career uncertainties. Acknowledging initial friction points helps separate emotional stress from actionable skill gaps."
+  },
+  {
+    "objectID": "reflections.html#transition-to-the-msc",
+    "href": "reflections.html#transition-to-the-msc",
+    "title": "Reflections & Skills Competence",
+    "section": "2. Transition to the MSc",
+    "text": "2. Transition to the MSc\n\nDescription & Feelings:\nTransitioning from an undergraduate Computer Science background and industry backend engineering into a UK MSc programme focused on biostatistics, epidemiology, causal inference, and clinical study design has been both stimulating and demanding. Initially, the shift in academic culture—characterized by fast-paced seminars, independent critical reading, and strict word-count limits—felt markedly different from software engineering environments where success is measured primarily by system throughput and code execution.\nEvaluation & Analysis:\nWhat worked well was applying a first-principles verification habit: whenever encountering abstract statistical formulations (such as multilevel models or clinical trial power calculations), cross-checking manual mathematical derivations against R and Stata simulations accelerated my conceptual mastery. However, group exercises—such as designing a randomized controlled trial protocol and presenting concise two-minute literature critiques—highlighted that strong coding skills alone are insufficient without structured scientific argumentation and synchronized team communication.\nConclusion & Action:\nThis transition has reshaped how I approach data problems: I now prioritize study design validity, bias control, and causal interpretability before selecting a machine learning architecture. Moving forward, I will continue pairing computational verification with active seminar participation to strengthen my academic voice."
+  },
+  {
+    "objectID": "reflections.html#skills-competence-across-the-four-domains",
+    "href": "reflections.html#skills-competence-across-the-four-domains",
+    "title": "Reflections & Skills Competence",
+    "section": "3. Skills Competence Across the Four Domains",
+    "text": "3. Skills Competence Across the Four Domains\n\nA. Areas of Highest Confidence & Supporting Experiences\n\nPersonal Effectiveness & Technical Execution:\nI feel most confident in independent technical problem-solving, software implementation, and quantitative data processing. Prior experience engineering distributed cloud storage and enterprise search infrastructure in C++ taught me how to debug complex systems methodically under tight constraints.\nQuantitative Modeling & Empirical Validation:\nThrough end-to-end projects—including my CNN Breast Histopathology Classification study (achieving 90%+ test accuracy) and Bank Credit Risk Assessment pipeline—I have built strong confidence in feature engineering, PyTorch/Scikit-learn modeling, and multi-metric validation (ROC-AUC, KS curves, PSI).\n\n\n\nB. Skills Most Valued by Employers\nBased on technical job specifications and industry trends in AI and Data Science, employers look beyond isolated algorithmic knowledge and prioritize three core competencies:\n\nProduction-Ready Engineering & Reproducibility: The ability to write clean, maintainable code (Python, C++, SQL, Git) and deploy scalable data pipelines rather than one-off notebooks.\nData Storytelling & Stakeholder Translation: Translating statistical outputs (such as risk scores or clinical trial metrics) into clear, actionable business or healthcare recommendations for non-technical decision-makers.\nCross-Functional Collaboration & Adaptability: Working effectively across multidisciplinary teams (clinicians, product managers, engineers) under ambiguous real-world data constraints.\n\n\n\nC. Priority Skills to Develop for MSc & Career Success\nTo maximize my performance on this MSc programme and competitiveness in the UK graduate market, I need to prioritize developing:\n\nCritical Academic Synthesis & Concise Communication (Academic & Employability): Mastering the ability to critique peer-reviewed literature succinctly and present complex technical findings within strict time or word limits.\nIndependent Research Design (Research Development): Moving from executing well-defined engineering specifications to formulating original research questions, managing ethical/data governance requirements, and designing rigorous experimental protocols for my MSc dissertation.\n\n\n\nD. Domain-by-Domain Development Plan (Year Ahead)\n\n1. Personal Effectiveness\n\nTarget Skills & Behaviours: Proactive workload prioritization across taught coursework, dissertation preparation, and graduate job applications; maintaining structured reflection habits.\nAction Steps: Implement weekly time-blocking schedules, break major assignments into bi-weekly milestones, and update this ePortfolio after each major module or project milestone.\nProgress Indicators: 100% on-time submission rate for coursework; documented reflection entries logged consistently each term.\nSupport Needed: University postgraduate study skills workshops on time management and productivity.\n\n\n\n2. Employability\n\nTarget Skills & Behaviours: Tailoring technical narratives for UK employers, competency-based interview communication, and proactive professional networking.\nAction Steps: Convert my Master CV into targeted role-specific CVs; expand this Quarto ePortfolio with interactive project walkthroughs; attend university tech/health career fairs and alumni panels.\nProgress Indicators: Constructive feedback from Careers Service advisors; progression to technical and behavioral interview stages.\nSupport Needed: 1-to-1 CV consultations, mock interview sessions, and employer networking events hosted by the University Careers Service.\n\n\n\n3. Academic Development\n\nTarget Skills & Behaviours: Critical appraisal of methodological limitations in published studies and precision in academic English writing.\nAction Steps: Prepare structured critical discussion questions ahead of weekly seminars; review marker feedback systematically before drafting subsequent coursework reports.\nProgress Indicators: Measurable improvement in rubric scores for critical analysis and academic clarity across Term 1 and Term 2 assessments.\nSupport Needed: Academic Writing Centre workshops, module leader office hours, and peer study group reviews.\n\n\n\n4. Research Development\n\nTarget Skills & Behaviours: End-to-end research project management, reproducible statistical workflows (R/Python/Stata), and scientific dissemination.\nAction Steps: Select an MSc dissertation topic aligned with Digital Health/Wearables or Applied ML; maintain version-controlled analysis pipelines on GitHub; practice presenting research proposals clearly.\nProgress Indicators: Formal approval of dissertation proposal, clean reproducible codebase, and successful dissertation submission.\nSupport Needed: Regular dissertation supervisor mentorship, departmental research seminars, and ethics/data governance guidance."
+  },
+  {
+    "objectID": "posts/breast-histopathology-cnn/index.html",
+    "href": "posts/breast-histopathology-cnn/index.html",
+    "title": "Classification of Breast Histopathological Images Based on CNNs",
+    "section": "",
+    "text": "Duration: March 2023\nTech Stack: Python, PyTorch, OpenCV, NumPy, Scikit-learn\nDataset: BreakHis (Breast Cancer Histopathological Database)"
+  },
+  {
+    "objectID": "posts/breast-histopathology-cnn/index.html#overview-motivation",
+    "href": "posts/breast-histopathology-cnn/index.html#overview-motivation",
+    "title": "Classification of Breast Histopathological Images Based on CNNs",
+    "section": "1. Overview & Motivation",
+    "text": "1. Overview & Motivation\nHistopathological examination remains the gold standard for diagnosing breast cancer, yet manual microscopic inspection is time-consuming and subject to inter-observer variability. In this project, I spearheaded the end-to-end development of a deep learning classification pipeline—from topic formulation and preprocessing design to model architecture benchmarking and clinical metric evaluation—to distinguish benign from malignant breast tissue images."
+  },
+  {
+    "objectID": "posts/breast-histopathology-cnn/index.html#data-preprocessing-pipeline",
+    "href": "posts/breast-histopathology-cnn/index.html#data-preprocessing-pipeline",
+    "title": "Classification of Breast Histopathological Images Based on CNNs",
+    "section": "2. Data & Preprocessing Pipeline",
+    "text": "2. Data & Preprocessing Pipeline\n\nDataset: Utilized the public BreakHis dataset, which comprises microscopic biopsy images of breast tumor tissue captured across multiple magnification factors (40X, 100X, 200X, and 400X).\nImage Standardization & Augmentation: Built a preprocessing workflow using Python, OpenCV, and NumPy to resize images, normalize pixel intensity distributions, and apply spatial data augmentation (random flips, rotations, and cropping) to prevent overfitting on limited medical samples."
+  },
+  {
+    "objectID": "posts/breast-histopathology-cnn/index.html#model-architecture-training",
+    "href": "posts/breast-histopathology-cnn/index.html#model-architecture-training",
+    "title": "Classification of Breast Histopathological Images Based on CNNs",
+    "section": "3. Model Architecture & Training",
+    "text": "3. Model Architecture & Training\n\nArchitecture Benchmarking: Implemented and compared custom Convolutional Neural Network (CNN) baselines against transfer learning architectures (pretrained backbones fine-tuned on histopathology features) using PyTorch.\nOptimization Strategy: Trained networks using Cross-Entropy Loss and the Adam optimizer with learning rate scheduling to ensure stable convergence across varying magnification scales."
+  },
+  {
+    "objectID": "posts/breast-histopathology-cnn/index.html#evaluation-key-results",
+    "href": "posts/breast-histopathology-cnn/index.html#evaluation-key-results",
+    "title": "Classification of Breast Histopathological Images Based on CNNs",
+    "section": "4. Evaluation & Key Results",
+    "text": "4. Evaluation & Key Results\nTo ensure reliability in a medical diagnostic context beyond raw accuracy, model performance was systematically evaluated using:\n\nConfusion Matrices to inspect false-negative and false-positive rates.\nROC Curves & AUC Metrics to measure discriminative capability across classification thresholds.\n\n\nKey Outcome: Transfer learning models consistently outperformed custom CNN baselines, achieving 90%+ test accuracy and demonstrating the practical feasibility of deep learning-assisted screening in digital pathology."
+  },
+  {
+    "objectID": "posts/breast-histopathology-cnn/index.html#future-improvements",
+    "href": "posts/breast-histopathology-cnn/index.html#future-improvements",
+    "title": "Classification of Breast Histopathological Images Based on CNNs",
+    "section": "5. Future Improvements",
+    "text": "5. Future Improvements\n\nIncorporating stain normalization (e.g., Macenko method) to reduce color variation across different laboratory slide preparations.\nIntegrating Grad-CAM visualizations to highlight the cellular regions driving model predictions for better clinical interpretability."
+  },
+  {
+    "objectID": "planning.html",
+    "href": "planning.html",
+    "title": "Career Planning: SWOT & SMART Action Plan",
+    "section": "",
+    "text": "Technical & Coding Foundation: Strong programming skills in Python, C++, R, and Stata, backed by real-world distributed system engineering experience.\nQuantitative Rigor: Solid grasp of machine learning pipelines, statistical modeling, and first-principles verification. \n\n\n\n\n\nAcademic Writing & Critical Synthesis: Adapting to UK postgraduate standards in critical literature appraisal and concise academic argumentation.\nDomain-Specific Clinical/UK Market Knowledge: Building deeper familiarity with UK healthcare/tech industry standards and networking norms. \n\n\n\n\n\nMSc Research Project: Chance to specialize in high-impact areas such as Digital Health, Wearable Analytics, or Applied NLP.\nUniversity Career & Skills Workshops: Access to UK graduate employability sessions, CV clinics, and industry networking events. \n\n\n\n\n\nCompetitive UK Graduate Job Market: High competition for AI/Data Science roles and visa sponsorship constraints.\nIntense MSc Timeline: Balancing heavy coursework, group projects, and early dissertation preparation simultaneously. \n\n\n\n\n\n\nHow was this activity?\nCompleting this SWOT analysis was a structured and grounding exercise. During an intensive MSc term, it is easy to become absorbed in immediate technical tasks—debugging scripts or preparing weekly seminar discussions—without stepping back to evaluate overall career readiness. Mapping internal capabilities against external market realities forced me to assess my profile objectively rather than relying solely on past engineering achievements.\nWhat did you learn about yourself?\nI realized that while my technical execution and quantitative problem-solving provide a strong competitive foundation, my biggest growth leverage does not lie in learning another programming syntax. Instead, it lies in translating technical depth into clear academic and commercial narratives, managing time proactively across competing priorities, and engaging earlier with the UK professional network. —"
+  },
+  {
+    "objectID": "planning.html#personal-swot-analysis",
+    "href": "planning.html#personal-swot-analysis",
+    "title": "Career Planning: SWOT & SMART Action Plan",
+    "section": "",
+    "text": "Technical & Coding Foundation: Strong programming skills in Python, C++, R, and Stata, backed by real-world distributed system engineering experience.\nQuantitative Rigor: Solid grasp of machine learning pipelines, statistical modeling, and first-principles verification. \n\n\n\n\n\nAcademic Writing & Critical Synthesis: Adapting to UK postgraduate standards in critical literature appraisal and concise academic argumentation.\nDomain-Specific Clinical/UK Market Knowledge: Building deeper familiarity with UK healthcare/tech industry standards and networking norms. \n\n\n\n\n\nMSc Research Project: Chance to specialize in high-impact areas such as Digital Health, Wearable Analytics, or Applied NLP.\nUniversity Career & Skills Workshops: Access to UK graduate employability sessions, CV clinics, and industry networking events. \n\n\n\n\n\nCompetitive UK Graduate Job Market: High competition for AI/Data Science roles and visa sponsorship constraints.\nIntense MSc Timeline: Balancing heavy coursework, group projects, and early dissertation preparation simultaneously. \n\n\n\n\n\n\nHow was this activity?\nCompleting this SWOT analysis was a structured and grounding exercise. During an intensive MSc term, it is easy to become absorbed in immediate technical tasks—debugging scripts or preparing weekly seminar discussions—without stepping back to evaluate overall career readiness. Mapping internal capabilities against external market realities forced me to assess my profile objectively rather than relying solely on past engineering achievements.\nWhat did you learn about yourself?\nI realized that while my technical execution and quantitative problem-solving provide a strong competitive foundation, my biggest growth leverage does not lie in learning another programming syntax. Instead, it lies in translating technical depth into clear academic and commercial narratives, managing time proactively across competing priorities, and engaging earlier with the UK professional network. —"
+  },
+  {
+    "objectID": "planning.html#action-plan-smart-goals",
+    "href": "planning.html#action-plan-smart-goals",
+    "title": "Career Planning: SWOT & SMART Action Plan",
+    "section": "2. Action Plan (SMART Goals)",
+    "text": "2. Action Plan (SMART Goals)\n\n\n\n\n\n\n\n\n\nTimeframe\nGoal Category\nSMART Goal Description\nSuccess Metric / Evidence\n\n\n\n\nShort-Term(Dec 2026 – Feb 2027)\nAcademic & Research Development\nComplete all Term 1 quantitative coursework and critical paper appraisals on schedule, and finalize my MSc dissertation topic and supervisor match (targeting Digital Health/Wearables or Applied ML) by 15 February 2027.\nModule grades; approved dissertation project selection form.\n\n\nShort-Term(Dec 2026 – Feb 2027)\nEmployability & Personal Effectiveness\nBook at least one 1-to-1 University Careers Service CV review, tailor my Master CV into two targeted profiles (AI/ML Engineer & Data Scientist), and submit 15+ targeted UK graduate/internship applications by 28 February 2027.\nUpdated CV versions; career clinic feedback notes; application tracker.\n\n\nMedium-Term(Mar 2027 – Aug 2027)\nResearch & Technical Portfolio\nExecute reproducible data analysis and model validation for my MSc dissertation by August 2027, and publish at least two new end-to-end technical case studies (with interactive visualizations) onto this ePortfolio.\nSubmitted MSc dissertation; live Quarto project pages & GitHub repos.\n\n\nLong-Term(Sep 2027 – 2029)\nCareer Progression\nSecure a full-time AI Engineer or Data Scientist role in the UK or international tech/healthcare sector upon graduation, and successfully lead the deployment of at least one end-to-end analytical or ML pipeline in production within my first 18 months.\nGraduate job offer; documented production system milestones."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Master Curriculum Vitae",
+    "section": "",
+    "text": "Note: This Master CV serves as a comprehensive, living record of my academic background, technical engineering experience, research projects, and skills, updated throughout my MSc programme.\nDownload Master CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Master Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\nMSc Applied Statistical Modelling and Health Informatics | King’s College London, UK (2026 – Present)\n\nRelevant Modules: Causal Modelling and Evaluation, Machine Learning, Natural Language Processing (NLP), Clinical Trials.\n\nBSc Computer Science (Data Science & Big Data technology) | Shanxi University, China (2020 – 2024)\n\nKey Focus: Data Structures & Algorithms, Distributed Systems, Database Architecture, Machine Learning, Big Data Processing."
+  },
+  {
+    "objectID": "cv.html#software-engineering-experience2024-2026",
+    "href": "cv.html#software-engineering-experience2024-2026",
+    "title": "Master Curriculum Vitae",
+    "section": "Software Engineering Experience(2024-2026)",
+    "text": "Software Engineering Experience(2024-2026)\n\nEnterprise Cloud Storage Backend System (Distributed Architecture)\n\nTech Stack: C++, Microservices, JWT Authentication, Linux\nArchitected and developed a distributed enterprise cloud storage backend integrated with internal office automation (OA) workflows.\nImplemented chunked file transfers with breakpoint resume capabilities and stateless JWT authentication, supporting 20,000 peak QPS, 280 Gb/s network bandwidth, and 99.9999% storage reliability.\n\n\n\nDistributed Paperless Office File Search Engine\n\nTech Stack: C++, Linux Epoll, Redis, Inverted Indexing, NLP Segmentation\nEngineered a high-throughput document retrieval engine featuring Chinese word segmentation, TF-IDF relevance weighting, and inverted indexing.\nIntegrated Epoll event-driven networking, priority-queue minimum edit distance query suggestions, and multi-tier LRU/Redis caching—handling 20,000 peak QPS and improving query efficiency by over 50%."
+  },
+  {
+    "objectID": "cv.html#research-data-science-projects",
+    "href": "cv.html#research-data-science-projects",
+    "title": "Master Curriculum Vitae",
+    "section": "Research & Data Science Projects",
+    "text": "Research & Data Science Projects\n\nBank Customer Credit Risk Assessment & Scoring System | Data Mining & ML Specialist (Sep 2023 – Nov 2023) — View Project Details →\n\nBuilt an end-to-end default prediction pipeline using behavioral feature engineering (annual consumption mean, zero-spending weeks, ATM frequency), benchmarking Logistic Regression and Random Forest via ROC-AUC, KS curves, and PSI.\n\nClassification of Breast Histopathological Images Based on CNNs | Project Lead (Mar 2023 – Jun 2023) — View Project Details →\n\nDeveloped PyTorch custom CNN and transfer learning pipelines on the multi-magnification BreakHis dataset using OpenCV/NumPy preprocessing, achieving 90%+ test accuracy."
+  },
+  {
+    "objectID": "cv.html#technical-skills-competencies",
+    "href": "cv.html#technical-skills-competencies",
+    "title": "Master Curriculum Vitae",
+    "section": "Technical Skills & Competencies",
+    "text": "Technical Skills & Competencies\n\nProgramming & Statistical Computing: Python (PyTorch, Scikit-learn, Pandas, NumPy, OpenCV), C++/C, R, Stata, SQL\nQuantitative & Modeling Methods: Supervised/Deep Learning, Causal Inference, Clinical Trial Design, Survival & Multilevel Analysis, Risk Scoring (ROC-AUC, KS, PSI)\nSystems & Infrastructure: Linux, Epoll, Microservices, Redis, MySQL, Oracle, Git, Docker\nLanguages: Mandarin Chinese (Native), English (Full Professional & Academic Proficiency), Japanese (Basic)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shiqi Zhong",
+    "section": "",
+    "text": "GitHub\n  \n  \n    \n     LinkedIn\n  \n  \n    \n     Email\n  \n  \n    \n     Resume / CV\n  \n\n  \n  \n\n\nI am an MSc student with a background in Computer Science, Data Science, and distributed backend engineering. My work bridges quantitative modeling (biostatistics, machine learning, risk analytics) and scalable software development.\nCurrently, I focus on Applied Machine Learning, Digital Health & Wearable Analytics, and Data-Driven Decision Systems, seeking opportunities as an AI Engineer, Data Scientist, or Quantitative/Algorithm Engineer.\n\nView My Career Action Plan →\nRead My MSc Reflections →\nExplore My Projects →"
+  },
+  {
+    "objectID": "index.html#hi-im-nikki",
+    "href": "index.html#hi-im-nikki",
+    "title": "Shiqi Zhong",
+    "section": "",
+    "text": "I am an MSc student with a background in Computer Science, Data Science, and distributed backend engineering. My work bridges quantitative modeling (biostatistics, machine learning, risk analytics) and scalable software development.\nCurrently, I focus on Applied Machine Learning, Digital Health & Wearable Analytics, and Data-Driven Decision Systems, seeking opportunities as an AI Engineer, Data Scientist, or Quantitative/Algorithm Engineer.\n\nView My Career Action Plan →\nRead My MSc Reflections →\nExplore My Projects →"
+  },
+  {
+    "objectID": "index.html#overarching-education-career-goals",
+    "href": "index.html#overarching-education-career-goals",
+    "title": "Shiqi Zhong",
+    "section": "Overarching Education & Career Goals",
+    "text": "Overarching Education & Career Goals\n\nEducation Goal: During my MSc in Applied Statistical Modelling and Health Informatics, I aim to achieve the following academic and technical goals:\n\nStrengthen my Statistical and Analytical Foundations\nDevelop Advanced AI and Machine Learning Skills\nProduce High-quality Independent Research\nEnhance Academic and Professional Communication\n\nCareer Goal: After graduation, I aim to secure a position in Data Science, AI Engineering or Machine Learning Engineering. I would like to gain practical experience in developing AI-driven applications, building predictive models and working with real-world data."
+  },
+  {
+    "objectID": "index.html#authentic-self-collage",
+    "href": "index.html#authentic-self-collage",
+    "title": "Shiqi Zhong",
+    "section": "Authentic Self Collage",
+    "text": "Authentic Self Collage\n\n\n\n(to be updated……)"
+  },
+  {
+    "objectID": "index.html#core-technical-stack",
+    "href": "index.html#core-technical-stack",
+    "title": "Shiqi Zhong",
+    "section": "Core Technical Stack",
+    "text": "Core Technical Stack\n\n\n🤖 Machine Learning & AI\n\nDeep Learning: PyTorch, CNNs, Transfer Learning, Computer Vision (OpenCV)\nTabular & Risk Modeling: Scikit-learn, Random Forest, Logistic Regression, Feature Engineering\nEvaluation: ROC-AUC, KS Curves, PSI, Cross-Validation\n\n\n\n📊 Data Science & Biostatistics\n\nLanguages: Python (Pandas, NumPy), R, Stata, SQL\nQuantitative Methods: Causal Inference, Clinical Trial Design, Multilevel & Survival Modeling, A/B Testing\n\n\n\n⚙️ Software & Systems Engineering\n\nBackend & Systems: C++, Linux, Epoll Event-Driven Architecture, Microservices\nData Infrastructure: Redis, MySQL, Inverted Indexing, Distributed Storage\nDevOps & Tools: Git, Docker, VS Code"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Shiqi Zhong",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nClassification of Breast Histopathological Images Based on CNNs\nDeep Learning / Medical AI — Benchmarked custom CNNs against PyTorch transfer learning models on the multi-magnification BreakHis dataset, achieving 90%+ test accuracy.\nBank Customer Credit Risk Assessment & Scoring System\nFinTech / Data Mining — Engineered behavioral credit indicators (spending continuity, ATM frequency) and validated Logistic Regression & Random Forest models via ROC-AUC, KS, and PSI.\nView All Projects & Technical Case Studies →"
+  },
+  {
+    "objectID": "posts/bank-credit-risk-assessment/index.html",
+    "href": "posts/bank-credit-risk-assessment/index.html",
+    "title": "Bank Customer Credit Risk Assessment & Scoring System",
+    "section": "",
+    "text": "Role: Data Mining & Machine Learning Specialist\nDuration: September 2023 – November 2023\nTech Stack: Python, Scikit-learn, Pandas, NumPy\nDomain: Credit Risk Modeling & Financial Analytics"
+  },
+  {
+    "objectID": "posts/bank-credit-risk-assessment/index.html#overview-business-objective",
+    "href": "posts/bank-credit-risk-assessment/index.html#overview-business-objective",
+    "title": "Bank Customer Credit Risk Assessment & Scoring System",
+    "section": "1. Overview & Business Objective",
+    "text": "1. Overview & Business Objective\nAccurate default prediction is critical for retail banking risk control and capital allocation. In this project, I designed and implemented an end-to-end credit risk assessment and scoring framework leveraging multi-dimensional customer demographic, transaction, and repayment behavior records to estimate default probabilities and segment high-risk banking clients."
+  },
+  {
+    "objectID": "posts/bank-credit-risk-assessment/index.html#data-preprocessing-feature-engineering",
+    "href": "posts/bank-credit-risk-assessment/index.html#data-preprocessing-feature-engineering",
+    "title": "Bank Customer Credit Risk Assessment & Scoring System",
+    "section": "2. Data Preprocessing & Feature Engineering",
+    "text": "2. Data Preprocessing & Feature Engineering\nExecuted a full data mining pipeline to transform raw banking logs into high-signal credit indicators:\n\nData Cleaning & Transformation: Handled missing values, treated extreme outliers, applied feature normalization, and performed categorical variable encoding during Exploratory Data Analysis (EDA).\nBehavioral Feature Construction: Engineered domain-specific features capturing customer consumption stability and repayment capacity, including:\n\nAnnual Spending Average (annual consumption mean)\nATM Withdrawal Frequency\nWeeks with Zero Spending (measuring account dormancy and cash-flow activity)"
+  },
+  {
+    "objectID": "posts/bank-credit-risk-assessment/index.html#modeling-comparative-analysis",
+    "href": "posts/bank-credit-risk-assessment/index.html#modeling-comparative-analysis",
+    "title": "Bank Customer Credit Risk Assessment & Scoring System",
+    "section": "3. Modeling & Comparative Analysis",
+    "text": "3. Modeling & Comparative Analysis\nDeveloped and benchmarked interpretable linear models against non-linear ensemble methods to balance predictive power with regulatory explainability:\n\nLogistic Regression: Built as a transparent baseline scorecard model to quantify directional feature effects on default odds.\nRandom Forest: Trained an ensemble tree model to capture complex non-linear interactions across transaction and repayment behaviors."
+  },
+  {
+    "objectID": "posts/bank-credit-risk-assessment/index.html#validation-metrics-key-findings",
+    "href": "posts/bank-credit-risk-assessment/index.html#validation-metrics-key-findings",
+    "title": "Bank Customer Credit Risk Assessment & Scoring System",
+    "section": "4. Validation Metrics & Key Findings",
+    "text": "4. Validation Metrics & Key Findings\nTo ensure statistical discrimination and population stability under real-world banking standards, models were rigorously validated using ROC-AUC, Kolmogorov-Smirnov (KS) curves, and Population Stability Index (PSI) metrics.\n\nKey Findings: Feature importance and model attribution analysis consistently identified “Weeks with Zero Spending” and “Annual Consumption Mean” as the strongest behavioral predictors of customer creditworthiness and default risk."
+  },
+  {
+    "objectID": "posts/bank-credit-risk-assessment/index.html#practical-takeaways",
+    "href": "posts/bank-credit-risk-assessment/index.html#practical-takeaways",
+    "title": "Bank Customer Credit Risk Assessment & Scoring System",
+    "section": "5. Practical Takeaways",
+    "text": "5. Practical Takeaways\n\nBehavioral transaction patterns (spending continuity and average volume) provide substantially stronger early-warning signals for credit default than static demographic attributes alone.\nCombining Random Forest feature discovery with Logistic Regression interpretability offers a practical workflow for financial risk teams requiring both accuracy and auditability."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Bank Customer Credit Risk Assessment & Scoring System\n\n\n\nPython\n\nMachine Learning\n\nFinTech\n\nRisk Modeling\n\nFeature Engineering\n\n\n\nEnd-to-end machine learning credit risk framework predicting banking client default probabilities using behavioral feature engineering, Logistic Regression, and Random…\n\n\n\n\n\n\nNov 27, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\nClassification of Breast Histopathological Images Based on CNNs\n\n\n\nPython\n\nPyTorch\n\nOpenCV\n\nComputer Vision\n\nMedical AI\n\n\n\nAutomated binary/multi-class classification of breast cancer histopathology images across multiple magnification levels using PyTorch transfer learning, achieving 90%+ test…\n\n\n\n\n\n\nJun 15, 2023\n\n\n\n\n\n\nNo matching items"
+  }
+]

@@ -1,0 +1,36 @@
+/* css styles */
+/* 首页三栏技术栈卡片 */
+.g-col-md-4 {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 1.2rem;
+    border: 1px solid #e9ecef;
+  }
+  
+  .g-col-md-4 h3 {
+    margin-top: 0;
+    font-size: 1.15rem;
+    border-bottom: 2px solid #dee2e6;
+    padding-bottom: 0.5rem;
+  }
+  
+  /* SWOT 四象限卡片样式 */
+  .swot-box {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1.2rem;
+    border: 1px solid #dee2e6;
+    border-top-width: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+  }
+  
+  .swot-s { border-top-color: #198754; } /* 绿色：优势 */
+  .swot-w { border-top-color: #dc3545; } /* 红色：劣势 */
+  .swot-o { border-top-color: #0d6efd; } /* 蓝色：机会 */
+  .swot-t { border-top-color: #fd7e14; } /* 橙色：威胁 */
+  
+  .btn {
+    margin-top: 0.5rem;
+    border-radius: 6px;
+    font-weight: 500;
+  }
