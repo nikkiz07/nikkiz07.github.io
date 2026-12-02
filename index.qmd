@@ -55,7 +55,7 @@ Currently, I focus on **Applied Machine Learning, Digital Health & Wearable Anal
 <!-- 
 *(制作好拼贴画后，将其放入 `images/collage.png` 并取消下面一行的注释)* -->
 
-<!-- ![My Authentic Self Collage](images/collage.png){width=85%} -->
+![My Authentic Self Collage](images/collage.png){width=85%}
 
 <!-- **Reflection on My Collage:**  
 *(用 3–5 句话解释拼贴画里的元素代表什么——例如你的工科背景、对数据与医疗健康的兴趣、个人核心价值观以及生活爱好。)* -->
