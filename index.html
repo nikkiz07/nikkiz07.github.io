@@ -209,7 +209,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="authentic-self-collage">Authentic Self Collage</h2>
 <!-- 
 *(制作好拼贴画后，将其放入 `images/collage.png` 并取消下面一行的注释)* -->
-<!-- ![My Authentic Self Collage](images/collage.png){width=85%} -->
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/collage.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>My Authentic Self Collage</figcaption>
+</figure>
+</div>
 <!-- **Reflection on My Collage:**  
 *(用 3–5 句话解释拼贴画里的元素代表什么——例如你的工科背景、对数据与医疗健康的兴趣、个人核心价值观以及生活爱好。)* -->
 <p><em>(to be updated……)</em></p>
@@ -325,7 +330,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/nikkiz07\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
